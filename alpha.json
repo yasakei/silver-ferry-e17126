@@ -1,8 +1,8 @@
 {
   "channel": "alpha",
-  "version": "0.1.0-alpha.11",
+  "version": "0.1.0-alpha.12",
   "target": "x86_64-unknown-linux-gnu",
-  "url": "https://github.com/yasakei/silver-ferry-e17126/releases/download/v0.1.0-alpha.11/yasakei-music-linux-x86_64",
-  "sha256": "ae5ff5bfd5da981de6d859042e77ca43ab57ebd0e399e9b95666996a945f1663",
-  "size": 68544880
+  "url": "https://github.com/yasakei/silver-ferry-e17126/releases/download/v0.1.0-alpha.12/yasakei-music-linux-x86_64",
+  "sha256": "556af8acde6a822a69eb4d1b9f0461cf5114467d3049a7abd0aaf810a9dff2da",
+  "size": 69073008
 }
